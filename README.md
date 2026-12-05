@@ -1,11 +1,11 @@
-# Ragnarok daily bot — first detector
+# Ragnarok daily bot 
 
-สถานะ: ตรวจจับกิจกรรมและทดสอบคลิกหนึ่งครั้ง ยังไม่ทำเควสอัตโนมัติ
+สถานะ: ตรวจจับกิจกรรมและคลิ๊กเม้าส์หนึ่งครั้ง แต่ยังไม่เริ่มทำเควสอัตโนมัติ
 
 ภาพที่รับจริงมีขนาด 2048x1280 แม้ตั้งค่าเกมแจ้งว่า 1920x1080
 รองรับภาพ 16:10 เช่น 2048x1280 และ 2560x1600 โดยตรวจบนภาพอ้างอิง 2048x1280 แล้วแปลงพิกัดกลับเป็นขนาดจริง
 ต้องรักษา UI scale ที่สัมพันธ์กับขนาดจอเดิม หาก UI ไม่ได้ขยายตามจอ อาจตรวจไม่พบและต้องเก็บ template ใหม่
-ไม่ยืดภาพต่างสัดส่วน เช่น 1920x1080
+
 
 ## Run on Windows / PowerShell
 
@@ -23,12 +23,12 @@ py -m venv .venv
 ถ้าเกมอยู่จออื่น ใช้ --monitor 2
 ทดสอบไฟล์เก่า: python detect_activity.py --image PATH
 คะแนน 0.85 เป็นเกณฑ์ตั้งต้น ไม่ใช่ความน่าจะเป็น ต้องทดสอบหลายฉาก/แสง/เอฟเฟกต์
-สคริปต์ไม่มีคำสั่งเมาส์หรือคีย์บอร์ด
+
 
 ## Git
 
 มี Git bundle แนบใน zip เพื่อเก็บประวัติ commit แรก
-หากต้องการเปิดเป็น repo ใหม่ (อย่าใช้ทับ repo เดิม):
+
 
 ```powershell
 git clone .\ragnarok-daily-bot.bundle ragnarok-daily-bot-git
@@ -37,9 +37,6 @@ git remote remove origin
 git remote add origin YOUR_REPOSITORY_URL
 git push -u origin main
 ```
-
-ยังไม่มี remote และยังไม่ได้ push ไป GitHub
-รายละเอียดงานทั้งหมดอยู่ docs/workflows.md
 
 ## v0.3 ทดสอบเปิดกิจกรรม
 
